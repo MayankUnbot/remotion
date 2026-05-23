@@ -16,7 +16,7 @@ const mockPromptSubmission: PromptSubmission = {
 	xUsername: null,
 	customAvatarUrl: null,
 	toolUsed: 'Claude Code',
-	modelUsed: 'claude-sonnet-4-20250514',
+	modelUsed: 'claude-opus-4-7',
 };
 
 createRoot(document.getElementById('root')!).render(
